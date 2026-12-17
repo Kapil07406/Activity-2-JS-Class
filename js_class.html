@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>JavaScript Class</title>
+</head>
+
+<body>
+
+    <h1>Student Information</h1>
+
+    <div id="output"></div>
+
+    <script>
+
+        class Student {
+
+            constructor(name, age) {
+
+                this.name = name;
+                this.age = age;
+
+            }
+
+            display() {
+
+                return "Name: " + this.name +
+                    "<br>Age: " + this.age;
+
+            }
+
+        }
+
+        let student1 = new Student("Rahul", 15);
+        let student2 = new Student("Aman", 16);
+
+        document.getElementById("output").innerHTML =
+            student1.display() + "<hr>" + student2.display();
+
+    </script>
+
+</body>
+
+</html>
